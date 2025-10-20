@@ -1,0 +1,17 @@
+/* You can add global styles to this file, and also import other style files */
+@import "gridstack/dist/gridstack.min.css";
+/* @import '~@nebular/theme/styles/theming'; */
+/* @import '~@nebular/theme/styles/themes/default'; */
+
+
+.gridstack {
+    background-color: #fff !important;
+}
+
+nb-accordion, nb-accordion-item-body {
+  height: 100%;
+}
+
+// .grid-stack-item[gs-id="1"] {
+//   height: calc(1 * 60px) !important; // ou une variable custom
+// }

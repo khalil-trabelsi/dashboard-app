@@ -1,0 +1,9 @@
+<nb-accordion class="h-100">
+ <nb-accordion-item [collapsed]="isCollapsed">
+  <nb-accordion-item-header (click)="toggle()">Product Details {{id}} {{isCollapsed }}</nb-accordion-item-header>
+  <nb-accordion-item-body>
+      <ng-template #container></ng-template>
+
+  </nb-accordion-item-body>
+ </nb-accordion-item>
+</nb-accordion>
